@@ -35,7 +35,7 @@
 ✔ I’m looking to collaborate with any <strong>Open - Source Machine Learning projects</strong><br>
 ✔ Ask from me anything you want, I will answer within minutes 😉<br>
 ✔ Fun fact : <em>I love Olives</em>😎<br><br><br><br></p>
-<p><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;<em><strong>My tools:</strong></em></p>
+<p><img src="https://media.tenor.com/nUoRbv8wWkAAAAAj/bowser-low-poly.gif" width="30px">&nbsp;<em><strong>My tools:</strong></em></p>
 <p align="left">
 <code> <img height="50" src="https://www.vectorlogo.zone/logos/python/python-ar21.svg"> </code>
 <code> <img height="50" src="https://www.vectorlogo.zone/logos/java/java-ar21.svg"> </code>
