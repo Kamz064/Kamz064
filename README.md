@@ -27,7 +27,7 @@
   <img src="https://media.giphy.com/media/gH3LO09IOiZIqePwv9/giphy.gif" width="50"> <b><i align="center">"Knowledge is Power" - Francis Bacon</i></b> <img src="https://media.giphy.com/media/qjqUcgIyRjsl2/giphy.gif" width="50">
 </p>
 <br><br>
-<img align="right" width="200px" height="200px" alt="side_sticker" src="https://tenor.com/bKLDT.gif"> 
+<img align="right" width="200px" height="200px" alt="side_sticker" src="https://tenor.com/en-GB/view/sonic-lowpoly-spin-retro-gif-23500215"> 
 <p><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px">&nbsp;<em><strong>About me …</strong></em></p>
 <p>✔ You can call me <em><strong>Kam</strong></em> 😊 <br>
 ✔ I’m currently developing a <strong>Personal Finance & Budgeting App</strong><br>
